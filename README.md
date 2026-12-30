@@ -64,5 +64,171 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RankFuel Leaderboards is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://rewardsfuel.com/
+RankFuel Leaderboards is the live leaderboard product from Rewards Fuel LLC (the contest and giveaway software company behind rewardsfuel.com, incorporated in Saint Kitts and Nevis). RankFuel lets organizers build live leaderboards for golf events, radio station charts, music tracks and other ranked contests, posting scores from a dashboard, a spreadsheet, a REST API or an AI agent, with fair tiebreaks and verifiable standings. A free remote MCP server named RankFuel Leaderboards (com.rewardsfuel/rankfuel on the MCP Registry) exposes tools to create leaderboards, add points, read and close boards, alongside the broader Rewards Fuel REST API, webhooks and MCP endpoints for contests, RFWIN verifiable draws and RF Signals market technicals.
+
+**Areas:** Company · Leaderboards · Contests · Giveaways · Gamification · MCP · AI Agents · Golf · Radio
+
+## RankFuel Leaderboards on APIs.io
+
+Everything profiled for RankFuel Leaderboards is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rewardsfuel-com/](https://apis.io/providers/rewardsfuel-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [RankFuel Leaderboards API](https://apis.io/apis/rewardsfuel-com/rankfuel-leaderboards-api/) — Provably-fair leaderboard REST API from RankFuel (Rewards Fuel LLC) to create leaderboards, submit scores with an Idempotency-Key, read rankings, and close,…
+- [RankFuel Leaderboards Contests API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-contests-api/) — Contest reads and writes
+- [RankFuel Leaderboards D API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-d-api/) — The D API from RankFuel Leaderboards, for d.
+- [RankFuel Leaderboards Draws API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-draws-api/) — The Draws API from RankFuel Leaderboards, for draws.
+- [RankFuel Leaderboards Entry methods API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-entry-methods-api/) — Requires write scope
+- [RankFuel Leaderboards Export API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-export-api/) — CSV downloads
+- [RankFuel Leaderboards Listener leaderboard API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-listener-leaderboard-api/) — The Listener leaderboard API from RankFuel Leaderboards, for listener leaderboard.
+- [RankFuel Leaderboards Prizes API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-prizes-api/) — Requires write scope
+- [RankFuel Leaderboards Signals API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-signals-api/) — RF Signals market technicals (read-only). Educational only, not investment advice.
+- [RankFuel Leaderboards User API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-user-api/) — The User API from RankFuel Leaderboards, for user.
+- [RankFuel Leaderboards Webhooks API](https://apis.io/apis/rewardsfuel-com/rewardsfuel-com-webhooks-api/) — Outbound webhook registration (hooks scope)
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RankFuel Leaderboards Agentic Access](https://apis.io/agentic-access/rewardsfuel-com/rewardsfuel-com-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [AnswerGuide](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-answer-guide/)
+- [ContestCreateBody](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-contest-create-body/)
+- [ContestDraft](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-contest-draft/)
+- [ContestPatch](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-contest-patch/)
+- [DrawRecord](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-draw-record/)
+- [DrawVisual](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-draw-visual/)
+- [DrawVisualTheme](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-draw-visual-theme/)
+- [EntryMethodCreate](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-entry-method-create/)
+- [Verification](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-verification/)
+- [WebhookCreate](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-webhook-create/)
+- [WebhookPatch](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-webhook-patch/)
+- [Winner](https://apis.io/schemas/rewardsfuel-com/rewardsfuel-com-winner/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rewardsfuel Com Context](https://apis.io/jsonld/rewardsfuel-com/rewardsfuel-com-context/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RankFuel Leaderboards Integrations Overlay](https://apis.io/overlays/rewardsfuel-com/rewardsfuel-com-integrations-overlay/)
+- [RankFuel Leaderboards Rfwin Overlay](https://apis.io/overlays/rewardsfuel-com/rewardsfuel-com-rfwin-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RankFuel Leaderboards API Rules](https://apis.io/rules/rewardsfuel-com/rewardsfuel-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RankFuel Leaderboards Authentication](https://apis.io/security/rewardsfuel-com/rewardsfuel-com-authentication/)
+- [RankFuel Leaderboards Domain Security](https://apis.io/security/rewardsfuel-com/rewardsfuel-com-domain-security/)
+- [RankFuel Leaderboards Vulnerability Disclosure](https://apis.io/security/rewardsfuel-com/rewardsfuel-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RankFuel Leaderboards Plans Pricing](https://apis.io/plans/rewardsfuel-com/rewardsfuel-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [RankFuel Leaderboards Rate Limits](https://apis.io/rate-limits/rewardsfuel-com/rewardsfuel-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://rnkfl.com/)
+- [Documentation](https://rnkfl.com/mcp)
+- [API reference](https://app.rewardsfuel.com/api/v1/docs)
+- [Pricing](https://rnkfl.com/pricing)
+- [Sign up](https://app.rewardsfuel.com/signup)
+- [Support](https://rewardsfuel.com/contact)
+- [Blog](https://rnkfl.com/blog/)
+- [Security](https://rewardsfuel.com/security)
+- [Terms of service](https://rewardsfuel.com/terms)
+- [Privacy policy](https://rewardsfuel.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 62.8** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 57.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.4 |
+| Developer ergonomics | 57.4 |
+| Access clarity | 59.1 |
+
+**Agent readiness 38.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | documented (partial credit) |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 28.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rewardsfuel-com/](https://apis.io/providers/rewardsfuel-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RankFuel Leaderboards: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rewardsfuel-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
